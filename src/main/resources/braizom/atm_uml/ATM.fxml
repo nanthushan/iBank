@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.effect.ImageInput?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="750.0" prefWidth="870.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="braizom.atm_uml.controllers.ATMController">
+   <children>
+      <GridPane prefHeight="750.0" prefWidth="870.0">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints maxHeight="479.4" minHeight="10.0" prefHeight="459.4" vgrow="SOMETIMES" />
+          <RowConstraints maxHeight="319.4" minHeight="10.0" prefHeight="189.39999999999998" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <GridPane style="-fx-background-color: lightgray; -fx-border-color: gray;">
+              <columnConstraints>
+                <ColumnConstraints hgrow="SOMETIMES" maxWidth="558.9999694824219" minWidth="10.0" prefWidth="558.9999694824219" />
+                <ColumnConstraints hgrow="SOMETIMES" maxWidth="380.0" minWidth="10.0" prefWidth="211.00003051757812" />
+              </columnConstraints>
+              <rowConstraints>
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints maxHeight="293.0" minHeight="10.0" prefHeight="293.0" vgrow="SOMETIMES" />
+                <RowConstraints maxHeight="210.39999999999998" minHeight="0.0" prefHeight="0.0" vgrow="SOMETIMES" />
+              </rowConstraints>
+               <children>
+                  <GridPane prefWidth="356.0" style="-fx-background-color: gray;" GridPane.rowSpan="2">
+                    <columnConstraints>
+                      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                    </columnConstraints>
+                    <rowConstraints>
+                        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                      <RowConstraints maxHeight="79.4" minHeight="10.0" prefHeight="70.4" vgrow="SOMETIMES" />
+                        <RowConstraints maxHeight="88.4" minHeight="10.0" prefHeight="70.0" vgrow="SOMETIMES" />
+                      <RowConstraints maxHeight="77.39999999999998" minHeight="10.0" prefHeight="70.0" vgrow="SOMETIMES" />
+                      <RowConstraints maxHeight="75.39999999999998" minHeight="10.0" prefHeight="70.0" vgrow="SOMETIMES" />
+                        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                    </rowConstraints>
+                     <children>
+                        <Button mnemonicParsing="false" onAction="#onClickOp0" style="-fx-background-radius: 50;" text="&gt;      " GridPane.halignment="CENTER" GridPane.rowIndex="2" GridPane.valignment="CENTER">
+                           <font>
+                              <Font size="25.0" />
+                           </font>
+                           <effect>
+                              <DropShadow />
+                           </effect></Button>
+                        <Button mnemonicParsing="false" onAction="#onClickOp2" style="-fx-background-radius: 50;" text="&gt;      " GridPane.halignment="CENTER" GridPane.rowIndex="3" GridPane.valignment="CENTER">
+                           <font>
+                              <Font size="25.0" />
+                           </font>
+                           <effect>
+                              <DropShadow />
+                           </effect></Button>
+                        <Button mnemonicParsing="false" onAction="#onClickOp4" style="-fx-background-radius: 50;" text="&gt;      " GridPane.halignment="CENTER" GridPane.rowIndex="4" GridPane.valignment="CENTER">
+                           <font>
+                              <Font size="25.0" />
+                           </font>
+                           <effect>
+                              <DropShadow />
+                           </effect></Button>
+                        <Button mnemonicParsing="false" onAction="#onClickOp1" style="-fx-background-radius: 50;" text="&lt;      " GridPane.columnIndex="4" GridPane.halignment="CENTER" GridPane.rowIndex="2" GridPane.valignment="CENTER">
+                           <font>
+                              <Font size="25.0" />
+                           </font>
+                           <effect>
+                              <DropShadow />
+                           </effect></Button>
+                        <Button mnemonicParsing="false" onAction="#onClickOp3" style="-fx-background-radius: 50;" text="&lt;      " GridPane.columnIndex="4" GridPane.halignment="CENTER" GridPane.rowIndex="3" GridPane.valignment="CENTER">
+                           <font>
+                              <Font size="25.0" />
+                           </font>
+                           <effect>
+                              <DropShadow />
+                           </effect></Button>
+                        <Button mnemonicParsing="false" onAction="#onClickOp5" style="-fx-background-radius: 50;" text="&lt;      " GridPane.columnIndex="4" GridPane.halignment="CENTER" GridPane.rowIndex="4" GridPane.valignment="CENTER">
+                           <font>
+                              <Font size="25.0" />
+                           </font>
+                           <effect>
+                              <DropShadow />
+                           </effect></Button>
+                        <Pane prefHeight="200.0" prefWidth="200.0" GridPane.columnIndex="1" GridPane.columnSpan="3" GridPane.rowIndex="1" GridPane.rowSpan="4">
+                           <children>
+                              <GridPane prefHeight="320.0" prefWidth="336.0" style="-fx-background-color: #C2FFF9; -fx-background-radius: 15; -fx-border-color: black; -fx-border-width: 5; -fx-border-radius: 10;">
+                                <columnConstraints>
+                                    <ColumnConstraints hgrow="SOMETIMES" maxWidth="186.20001220703125" minWidth="10.0" prefWidth="168.0" />
+                                  <ColumnConstraints hgrow="SOMETIMES" maxWidth="169.0" minWidth="10.0" prefWidth="168.0" />
+                                </columnConstraints>
+                                <rowConstraints>
+                                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                </rowConstraints>
+                                 <children>
+                                    <Label fx:id="option4" alignment="CENTER" prefHeight="32.0" prefWidth="148.0" text="Option 4" GridPane.halignment="CENTER" GridPane.rowIndex="3" GridPane.valignment="CENTER">
+                                       <font>
+                                          <Font size="15.0" />
+                                       </font></Label>
+                                    <Label fx:id="option1" alignment="CENTER" contentDisplay="RIGHT" prefHeight="32.0" prefWidth="148.0" text="Option 1" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="1" GridPane.valignment="CENTER">
+                                       <font>
+                                          <Font size="15.0" />
+                                       </font></Label>
+                                    <Label fx:id="option0" alignment="CENTER" prefHeight="32.0" prefWidth="148.0" text="Option 0" GridPane.halignment="CENTER" GridPane.rowIndex="1" GridPane.valignment="CENTER">
+                                       <font>
+                                          <Font size="15.0" />
+                                       </font></Label>
+                                    <Label fx:id="option2" alignment="CENTER" prefHeight="32.0" prefWidth="148.0" text="Option 2" GridPane.halignment="CENTER" GridPane.rowIndex="2" GridPane.valignment="CENTER">
+                                       <font>
+                                          <Font size="15.0" />
+                                       </font></Label>
+                                    <Label fx:id="option3" alignment="CENTER" prefHeight="32.0" prefWidth="148.0" text="Option 3" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="2" GridPane.valignment="CENTER">
+                                       <font>
+                                          <Font size="15.0" />
+                                       </font></Label>
+                                    <Label fx:id="windowTitle" alignment="CENTER" prefHeight="48.0" prefWidth="336.0" text="Window Title" GridPane.columnSpan="2" GridPane.halignment="CENTER" GridPane.valignment="CENTER">
+                                       <font>
+                                          <Font name="System Bold" size="25.0" />
+                                       </font></Label>
+                                    <Label fx:id="option5" alignment="CENTER" prefHeight="32.0" prefWidth="148.0" text="Option 5" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="3" GridPane.valignment="CENTER">
+                                       <font>
+                                          <Font size="15.0" />
+                                       </font></Label>
+                                    <Label fx:id="windowTitle1" alignment="CENTER" contentDisplay="CENTER" prefHeight="36.0" prefWidth="168.0" text="Window Title 1" textAlignment="CENTER" GridPane.columnSpan="2" GridPane.halignment="CENTER" GridPane.rowIndex="1" GridPane.valignment="BOTTOM">
+                                       <font>
+                                          <Font name="System Bold" size="22.0" />
+                                       </font>
+                                    </Label>
+                                 </children>
+                              </GridPane>
+                           </children>
+                        </Pane>
+                     </children>
+                  </GridPane>
+                  <Button fx:id="printer" onAction="#onClickPrint" prefHeight="31.0" prefWidth="221.0" text="Receipt Printer" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="2" GridPane.valignment="CENTER">
+                     <effect>
+                        <ImageInput>
+                           <source>
+                              <Image url="file:/C:/Users/ambro/IdeaProjects/ATM_UML/src/main/resources/braizom/atm_uml/img/ReceiptPrinter.png" />
+                           </source>
+                        </ImageInput>
+                     </effect></Button>
+                  <Button fx:id="dispenser" mnemonicParsing="false" onAction="#onClickDispenser" prefHeight="55.0" prefWidth="400.0" text="Cash Dispenser" GridPane.halignment="CENTER" GridPane.rowIndex="2" GridPane.valignment="CENTER">
+                     <effect>
+                        <ImageInput>
+                           <source>
+                              <Image url="file:/C:/Users/ambro/IdeaProjects/ATM_UML/src/main/resources/braizom/atm_uml/img/CashDispenser.png" />
+                           </source>
+                        </ImageInput>
+                     </effect></Button>
+                  <Button fx:id="reader" mnemonicParsing="false" onAction="#onClickCard" prefHeight="100.0" prefWidth="137.0" text="Card Reader" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="1" GridPane.valignment="CENTER">
+                     <effect>
+                        <ImageInput>
+                           <source>
+                              <Image url="file:/C:/Users/ambro/IdeaProjects/ATM_UML/src/main/resources/braizom/atm_uml/img/CardReader.png" />
+                           </source>
+                        </ImageInput>
+                     </effect>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor></Button>
+               </children>
+            </GridPane>
+            <GridPane style="-fx-background-color: gray; -fx-border-color: gray; -fx-border-width: 10;" GridPane.rowIndex="1">
+              <columnConstraints>
+                  <ColumnConstraints hgrow="SOMETIMES" maxWidth="469.0" minWidth="10.0" prefWidth="183.0" />
+                <ColumnConstraints hgrow="SOMETIMES" maxWidth="472.0000244140625" minWidth="10.0" prefWidth="472.0000244140625" />
+                <ColumnConstraints hgrow="SOMETIMES" maxWidth="310.0" minWidth="10.0" prefWidth="183.0" />
+              </columnConstraints>
+              <rowConstraints>
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+              </rowConstraints>
+               <children>
+                  <GridPane prefWidth="473.0" style="-fx-background-color: lightgray; -fx-background-radius: 15;" GridPane.columnIndex="1">
+                    <columnConstraints>
+                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                    </columnConstraints>
+                    <rowConstraints>
+                        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                      <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                      <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                      <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                    </rowConstraints>
+                     <children>
+                        <Button mnemonicParsing="false" onAction="#onClick7" style="-fx-background-radius: 50;" text="7 ⠼⠛" GridPane.halignment="CENTER" GridPane.valignment="CENTER">
+                           <font>
+                              <Font size="25.0" />
+                           </font>
+                           <effect>
+                              <DropShadow />
+                           </effect></Button>
+                        <Button mnemonicParsing="false" onAction="#onClick8" style="-fx-background-radius: 50;" text="8 ⠼⠓" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.valignment="CENTER">
+                           <font>
+                              <Font size="25.0" />
+                           </font>
+                           <effect>
+                              <DropShadow />
+                           </effect></Button>
+                        <Button mnemonicParsing="false" onAction="#onClick9" style="-fx-background-radius: 50;" text="9 ⠼   " GridPane.columnIndex="2" GridPane.halignment="CENTER" GridPane.valignment="CENTER">
+                           <font>
+                              <Font size="25.0" />
+                           </font>
+                           <effect>
+                              <DropShadow />
+                           </effect></Button>
+                        <Button mnemonicParsing="false" onAction="#onClick4" style="-fx-background-radius: 50;" text="4 ⠼⠙" GridPane.halignment="CENTER" GridPane.rowIndex="1" GridPane.valignment="CENTER">
+                           <font>
+                              <Font size="25.0" />
+                           </font>
+                           <effect>
+                              <DropShadow />
+                           </effect></Button>
+                        <Button mnemonicParsing="false" onAction="#onClick5" style="-fx-background-radius: 50;" text="5 ⠼⠑" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="1" GridPane.valignment="CENTER">
+                           <font>
+                              <Font size="25.0" />
+                           </font>
+                           <effect>
+                              <DropShadow />
+                           </effect></Button>
+                        <Button mnemonicParsing="false" onAction="#onClick6" style="-fx-background-radius: 50;" text="6 ⠼⠋" GridPane.columnIndex="2" GridPane.halignment="CENTER" GridPane.rowIndex="1" GridPane.valignment="CENTER">
+                           <font>
+                              <Font size="25.0" />
+                           </font>
+                           <effect>
+                              <DropShadow />
+                           </effect></Button>
+                        <Button mnemonicParsing="false" onAction="#onClick1" style="-fx-background-radius: 50;" text="1 ⠼⠁" GridPane.halignment="CENTER" GridPane.rowIndex="2" GridPane.valignment="CENTER">
+                           <font>
+                              <Font size="25.0" />
+                           </font>
+                           <effect>
+                              <DropShadow />
+                           </effect></Button>
+                        <Button mnemonicParsing="false" onAction="#onClick2" style="-fx-background-radius: 50;" text="2 ⠼⠃" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="2" GridPane.valignment="CENTER">
+                           <font>
+                              <Font size="25.0" />
+                           </font>
+                           <effect>
+                              <DropShadow />
+                           </effect></Button>
+                        <Button mnemonicParsing="false" onAction="#onClick3" style="-fx-background-radius: 50;" text="3 ⠼⠉" GridPane.columnIndex="2" GridPane.halignment="CENTER" GridPane.rowIndex="2" GridPane.valignment="CENTER">
+                           <font>
+                              <Font size="25.0" />
+                           </font>
+                           <effect>
+                              <DropShadow />
+                           </effect></Button>
+                        <Button mnemonicParsing="false" onAction="#onClick0" style="-fx-background-radius: 50;" text="0 ⠼⠚" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="3" GridPane.valignment="CENTER">
+                           <font>
+                              <Font size="25.0" />
+                           </font>
+                           <effect>
+                              <DropShadow />
+                           </effect></Button>
+                        <Button mnemonicParsing="false" onAction="#onClickDel" style="-fx-background-radius: 50; -fx-background-color: red;" text="X      " GridPane.columnIndex="3" GridPane.halignment="CENTER" GridPane.valignment="CENTER">
+                           <font>
+                              <Font size="25.0" />
+                           </font>
+                           <effect>
+                              <DropShadow />
+                           </effect></Button>
+                        <Button mnemonicParsing="false" onAction="#onClickClr" style="-fx-background-radius: 50; -fx-background-color: yellow;" text="&lt;      " GridPane.columnIndex="3" GridPane.halignment="CENTER" GridPane.rowIndex="1" GridPane.valignment="CENTER">
+                           <font>
+                              <Font size="25.0" />
+                           </font>
+                           <effect>
+                              <DropShadow />
+                           </effect></Button>
+                        <Button mnemonicParsing="false" onAction="#onClickVal" style="-fx-background-radius: 50; -fx-background-color: lime;" text="O      " GridPane.columnIndex="3" GridPane.halignment="CENTER" GridPane.rowIndex="3" GridPane.valignment="CENTER">
+                           <font>
+                              <Font size="25.0" />
+                           </font>
+                           <effect>
+                              <DropShadow />
+                           </effect></Button>
+                     </children>
+                  </GridPane>
+               </children>
+            </GridPane>
+         </children>
+      </GridPane>
+   </children>
+</Pane>

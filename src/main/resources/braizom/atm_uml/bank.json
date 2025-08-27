@@ -1,0 +1,30 @@
+[
+  {
+    "name" : "John Doe",
+    "number" : "5698-1997-1661-1919",
+    "type" : "Mastercard",
+    "code" : 5539,
+    "balance": 2500.0
+  },
+  {
+    "name" : "Jane Doe",
+    "number" : "4668-1889-4914-1577",
+    "type" : "Mastercard",
+    "code" : 8963,
+    "balance" : 950.0
+  },
+  {
+    "name" : "Ibrahim Kesavan",
+    "number" : "5619-6269-1887-1893",
+    "type" : "Visa",
+    "code" : 6532,
+    "balance" : 100.0
+  },
+  {
+    "name" : "Pankaj Kamthan",
+    "number" : "2367-5688-1245-3692",
+    "type" : "Visa",
+    "code" : 4576,
+    "balance" : 1780.0
+  }
+]
